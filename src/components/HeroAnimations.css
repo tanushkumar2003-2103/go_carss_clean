@@ -1,0 +1,30 @@
+/* Fade + Slide Up Animation */
+@keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(25px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.hero-title {
+    animation: fadeUp 0.9s ease-out forwards;
+}
+
+.hero-para {
+    animation: fadeUp 1.2s ease-out forwards;
+    animation-delay: 0.2s;
+}
+
+.hero-card {
+    animation: fadeUp 1.4s ease-out forwards;
+    animation-delay: 0.4s;
+}
+
+/* Floating Animation (Hero Image) */
+@keyframes floating {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+.floating-img {
+    animation: floating 4s ease-in-out infinite;
+}
